@@ -1,0 +1,6 @@
+{
+  "name": "OrganizeMe",
+  "description": "An AI-powered mobile assistant for managing notes, todos, earnings, and expenses with natural language and intuitive dashboards.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
